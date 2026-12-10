@@ -1,0 +1,55 @@
+# Contributing
+
+## Rules
+
+- **Every pull request has a GitHub issue.** Search the existing issues first. When no
+  issue exists, open one, and then link it in the pull request with `Fixes #123`. The issue
+  is where we agree on the problem before somebody reviews a solution.
+- **Create your branch from `main`.**
+- **The title of the pull request is a [conventional commit]**, such as
+  `fix: fix the return type of toArray`. We squash a pull request into one commit.
+  The release tooling reads the title to make the release and the changelog.
+- **Run the tests before you open the pull request.** A pull request with a failed test is
+  not reviewed.
+
+## What belongs in this package
+
+Add a helper to this package only when all of these are true:
+
+- More than one project needs it.
+- It knows nothing about MyParcel, such as carriers, shipments or the API. That code goes in
+  the project that owns it.
+- It needs no other package. This package has no dependencies.
+- No language feature and no third-party library offers it.
+
+Add an entry to "Contents" in `README.md` for each type guard, type or function that you add.
+
+## Set up the project
+
+You need:
+
+- Node.js 24, version 24.21 or later
+- pnpm 12, version 12.11 or later
+
+```shell
+pnpm install
+pnpm build
+```
+
+The pre-commit hook writes the `index.ts` files in `src/`, formats the staged files and runs
+the tests.
+
+`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
+MyParcel developers. Only they can read the repository that holds it. For everyone else,
+Claude Code cannot load the plugin and works without it.
+
+## Run the tests
+
+```shell
+pnpm test:run --coverage
+pnpm test:types
+```
+
+`vitest.config.ts` holds the coverage thresholds.
+
+[conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary

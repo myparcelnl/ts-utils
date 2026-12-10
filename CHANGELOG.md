@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.15.9](https://github.com/myparcelnl/ts-utils/compare/v1.15.8...v1.15.9) (2026-12-10)
+
 ## [1.15.8](https://github.com/myparcelnl/ts-utils/compare/v1.15.7...v1.15.8) (2026-11-18)
 
 ### ⚠ BREAKING CHANGES

@@ -22,6 +22,8 @@ Add a helper to this package only when all of these are true:
 - It needs no other package. This package has no dependencies.
 - No language feature and no third-party library offers it.
 
+Add an entry to "Contents" in `README.md` for each type guard, type or function that you add.
+
 ## Set up the project
 
 You need:

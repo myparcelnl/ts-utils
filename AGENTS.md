@@ -28,8 +28,7 @@ removed export is a breaking change for them.
 
 ## Documentation
 
-- `README.md`: installation and usage, for a person who uses the package. Add each new
-  util to "Contents".
+- `README.md`: installation and usage, for a person who uses the package.
 - `CONTRIBUTING.md`: what a developer or an agent must know to set up and contribute code.
 - `docs/`: what is too long for `CONTRIBUTING.md`, for the same developer or agent.
 - `AGENTS.md`: rules for agents only, and context that an agent cannot look up.

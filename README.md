@@ -124,7 +124,7 @@ type Result = ExtractRecordKeys<{a: string; b: number; c: string}, string>; // '
 
 #### [MakeOptional](src/types/makeOptional.ts)
 
-Makes the given keys optional.
+Makes the given key optional. Pass one key: with more keys, only one of them can be left out.
 
 ```ts
 import {type MakeOptional} from '@myparcel-dev/ts-utils';

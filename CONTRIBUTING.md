@@ -6,11 +6,16 @@
   issue exists, open one, and then link it in the pull request with `Fixes #123`. The issue
   is where we agree on the problem before somebody reviews a solution.
 - **Create your branch from `main`.**
+- **Keep your pull request small and about one subject.** That makes it easier to review.
 - **The title of the pull request is a [conventional commit]**, such as
   `fix: fix the return type of toArray`. We squash a pull request into one commit.
   The release tooling reads the title to make the release and the changelog.
 - **Run the tests before you open the pull request.** A pull request with a failed test is
   not reviewed.
+- **Report a security vulnerability in private.** Send an email to security@myparcel.nl, and do
+  not open a public issue.
+- **Please write in English**, so that everyone can understand it. An issue in Dutch is fine
+  too.
 
 ## What belongs in this package
 
@@ -23,6 +28,8 @@ Add a helper to this package only when all of these are true:
 - No language feature and no third-party library offers it.
 
 Add an entry to "Contents" in `README.md` for each type guard, type or function that you add.
+Export it in the `index.ts` of its folder too, or nobody can import it. Do not rely on the
+pre-commit hook for this.
 
 ## Set up the project
 
@@ -35,9 +42,6 @@ You need:
 pnpm install
 pnpm build
 ```
-
-The pre-commit hook writes the `index.ts` files in `src/`, formats the staged files and runs
-the tests.
 
 ## Run the tests
 

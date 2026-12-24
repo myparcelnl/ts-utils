@@ -39,10 +39,6 @@ pnpm build
 The pre-commit hook writes the `index.ts` files in `src/`, formats the staged files and runs
 the tests.
 
-`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
-MyParcel developers. Only they can read the repository that holds it. For everyone else,
-Claude Code cannot load the plugin and works without it.
-
 ## Run the tests
 
 ```shell
@@ -51,5 +47,11 @@ pnpm test:types
 ```
 
 `vitest.config.ts` holds the coverage thresholds.
+
+## Using Claude
+
+`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
+MyParcel developers. Only they can read the repository that holds it. For everyone else,
+Claude Code cannot load the plugin and works without it.
 
 [conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary
